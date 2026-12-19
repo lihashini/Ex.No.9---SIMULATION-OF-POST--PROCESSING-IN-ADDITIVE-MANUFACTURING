@@ -1,6 +1,6 @@
 # Ex.No.-6.2 - SIMULATION OF POST PROCESSING IN ADDITIVE MANUFACTURING
 
-### DATE: 07/12/2026 
+### DATE: 17/12/2026 
 
 ## AIM: 
 ### To simulate the post processing of 3d printed parts via support Removal, UV Curing & Heat Treatment.
